@@ -10,7 +10,7 @@ class CounterPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return BlocProvider(
-      create: (_) => CounterBloc(),
+      create: (_) => CounterBloc()..add(const CounterStarted()),
       child: const CounterView(),
     );
   }

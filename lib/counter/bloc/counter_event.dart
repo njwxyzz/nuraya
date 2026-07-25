@@ -7,6 +7,10 @@ abstract class CounterEvent extends Equatable {
   List<Object> get props => [];
 }
 
+class CounterStarted extends CounterEvent {
+  const CounterStarted();
+}
+
 class CounterIncremented extends CounterEvent {
   const CounterIncremented();
 }
@@ -21,5 +25,5 @@ class CounterTargetChanged extends CounterEvent {
   const CounterTargetChanged(this.newTarget);
 
   @override
-  List<Object> get props => [newTarget]; 
+  List<Object> get props => [newTarget];
 }
